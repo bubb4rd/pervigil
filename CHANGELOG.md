@@ -5,6 +5,18 @@ Versions follow [Semantic Versioning](https://semver.org). Releases up to
 1.30.0 shipped as Keepresso, which Pervigil is forked from; their entries are
 kept as written.
 
+## [2.0.2] - 2026-12-06
+
+### Fixed
+
+- **Stop holding a sleeping Mac awake.** Pervigil now stands down from
+  will-sleep until full wake so a dark wake cannot take a power assertion and
+  keep a sleeping Mac awake on battery.
+- **Close sessions on quit and heal crash gaps.** Exiting Pervigil now records
+  the session stop instead of leaving open starts in statistics, unexpected
+  stops heal at the last recorded heartbeat, and the new sleep/exit strings are
+  localized across all 15 languages.
+
 ## [2.0.1] - 2026-11-23
 
 ### Changed
